@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Charles Terrence R. Nierva — Portfolio</title>
+  <style>
+    :root {
+      --paper: #f6f6f3;
+      --ink: #141413;
+      --muted: #5c5e58;
+      --moss: #4d6b47;
+      --line: #141413;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      padding: 2rem 1.25rem 5rem;
+    }
+
+    .sheet {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    /* Hero Image Frame */
+    .hero-frame {
+      border: 1px solid var(--line);
+      background: #fff;
+      margin-bottom: 3rem;
+    }
+
+    .hero-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Section Headers */
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-head h2 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Projects Grid */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 4rem;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      padding: 1.25rem;
+      background: #fafaf8;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: #2b2c29;
+      margin-bottom: 1.25rem;
+    }
+
+    .links {
+      display: flex;
+      gap: 1rem;
+      border-top: 1px dashed #b8b8b2;
+      padding-top: 0.75rem;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+    }
+
+    a:hover {
+      background: var(--ink);
+      color: var(--paper);
+    }
+
+    /* Certifications List */
+    .cert-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .cert-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.9rem 0;
+      border-bottom: 1px solid #d4d4ce;
+    }
+
+    .cert-title {
+      font-weight: 500;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+
+    <!-- Your Generated Meadow Banner -->
+    <header class="hero-frame">
+      <img src="assets/hero.jpg" alt="Portfolio Index 01 — Projects and Certifications">
+    </header>
+
+    <!-- 01. Projects -->
+    <section id="projects">
+      <div class="section-head">
+        <h2>01. Projects (Source)</h2>
+        <span class="mono">DIR // REPOSITORIES</span>
+      </div>
+
+      <div class="projects">
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="mono">[PRJ_01]</span>
+              <span class="mono">PYTHON / STREAMLIT</span>
+            </div>
+            <h3>Project Title One</h3>
+            <p>Short description of what this project does and how it was built.</p>
+          </div>
+          <div class="links">
+            <a href="https://github.com/yourusername/repo-1" target="_blank">GITHUB REPO ↗</a>
+            <a href="assets/project-1.zip">SOURCE .ZIP ↓</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <span class="mono">[PRJ_02]</span>
+              <span class="mono">STACK / LANGUAGE</span>
+            </div>
+            <h3>Project Title Two</h3>
+            <p>Short description of your second project.</p>
+          </div>
+          <div class="links">
+            <a href="https://github.com/yourusername/repo-2" target="_blank">GITHUB REPO ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02. Certifications -->
+    <section id="certifications">
+      <div class="section-head">
+        <h2>02. Certifications</h2>
+        <span class="mono">VERIFIED // PROOF</span>
+      </div>
+
+      <div class="cert-list">
+        <div class="cert-row">
+          <div>
+            <div class="cert-title">Certification Name</div>
+            <div class="mono">ISSUER // DATE</div>
+          </div>
+          <a href="assets/cert-1.pdf" target="_blank">VIEW PROOF (PDF/IMG) ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span class="mono">CHARLES TERRENCE R. NIERVA</span>
+      <span class="mono">STATUS: MAIN_BRANCH</span>
+    </footer>
+
+  </main>
+</body>
+</html>
