@@ -8,15 +8,19 @@
     :root {
       --paper: #f6f6f3;
       --ink: #141413;
-      --muted: #5c5e58;
-      --moss: #4d6b47;
+      --muted: #575953;
       --line: #141413;
+      --card-bg: rgba(250, 250, 248, 0.88);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      background: var(--paper);
+      background-color: var(--paper);
+      background-image: url("assets/bg-nurture.jpeg");
+      background-size: cover;
+      background-position: center top;
+      background-attachment: fixed;
       color: var(--ink);
       font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
       line-height: 1.5;
@@ -28,14 +32,14 @@
       margin: 0 auto;
     }
 
-    /* Hero Image Frame */
-    .hero-frame {
+    /* Header Banner */
+    .first-frame {
       border: 1px solid var(--line);
       background: #fff;
       margin-bottom: 3rem;
     }
 
-    .hero-frame img {
+    .first-frame img {
       display: block;
       width: 100%;
       height: auto;
@@ -75,10 +79,18 @@
     .card {
       border: 1px solid var(--line);
       padding: 1.25rem;
-      background: #fafaf8;
+      background: var(--card-bg);
+      backdrop-filter: blur(2px);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      min-height: 220px;
+    }
+
+    .card--blank {
+      border-style: dashed;
+      border-color: #9b9d96;
+      background: rgba(250, 250, 248, 0.45);
     }
 
     .card-top {
@@ -101,6 +113,7 @@
 
     .links {
       display: flex;
+      flex-wrap: wrap;
       gap: 1rem;
       border-top: 1px dashed #b8b8b2;
       padding-top: 0.75rem;
@@ -122,6 +135,10 @@
     /* Certifications List */
     .cert-list {
       border-top: 1px solid var(--line);
+      background: rgba(250, 250, 248, 0.75);
+      padding: 0 1rem;
+      border-left: 1px solid #d4d4ce;
+      border-right: 1px solid #d4d4ce;
     }
 
     .cert-row {
@@ -130,12 +147,21 @@
       justify-content: space-between;
       align-items: center;
       gap: 0.75rem;
-      padding: 0.9rem 0;
+      padding: 0.95rem 0;
       border-bottom: 1px solid #d4d4ce;
+    }
+
+    .cert-row:last-child {
+      border-bottom: 1px solid var(--line);
     }
 
     .cert-title {
       font-weight: 500;
+    }
+
+    .cert-actions {
+      display: flex;
+      gap: 1rem;
     }
 
     footer {
@@ -143,22 +169,24 @@
       padding-top: 1rem;
       border-top: 1px solid var(--line);
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
+      gap: 0.5rem;
     }
   </style>
 </head>
 <body>
   <main class="sheet">
 
-    <!-- Your Generated Meadow Banner -->
-    <header class="hero-frame">
-      <img src="assets/hero.jpg" alt="Portfolio Index 01 — Projects and Certifications">
+    <!-- Header Banner -->
+    <header class="first-frame">
+      <img src="assets/first.jpeg" alt="Meadow botanical line art banner">
     </header>
 
-    <!-- 01. Projects -->
+    <!-- Projects -->
     <section id="projects">
       <div class="section-head">
-        <h2>01. Projects (Source)</h2>
+        <h2>Projects (Source)</h2>
         <span class="mono">DIR // REPOSITORIES</span>
       </div>
 
@@ -166,55 +194,80 @@
         <article class="card">
           <div>
             <div class="card-top">
-              <span class="mono">[PRJ_01]</span>
-              <span class="mono">PYTHON / STREAMLIT</span>
+              <span class="mono">OOP_EDU_MINIGAME</span>
+              <span class="mono">PYTHON / STREAMLIT / SUPABASE</span>
             </div>
-            <h3>Project Title One</h3>
-            <p>Short description of what this project does and how it was built.</p>
+            <h3>Educational Minigame Application (VoidingBoredom)</h3>
+            <p>Object-oriented Python &amp; Streamlit educational game structured with Model-View-Controller-Repository architecture, featuring custom logic engines, spaced repetition review cards, combo progression, and Supabase persistence.</p>
           </div>
           <div class="links">
-            <a href="https://github.com/yourusername/repo-1" target="_blank">GITHUB REPO ↗</a>
-            <a href="assets/project-1.zip">SOURCE .ZIP ↓</a>
+            <a href="https://github.com/chancecharter-78/Private_Draft_OOP_Edu_Minigame" target="_blank" rel="noopener">GITHUB REPO ↗</a>
+            <a href="assets/Private_Draft_OOP_Edu_Minigame-VoidingBoredoma08n.zip" download>SOURCE .ZIP ↓</a>
           </div>
         </article>
 
-        <article class="card">
-          <div>
-            <div class="card-top">
-              <span class="mono">[PRJ_02]</span>
-              <span class="mono">STACK / LANGUAGE</span>
-            </div>
-            <h3>Project Title Two</h3>
-            <p>Short description of your second project.</p>
-          </div>
-          <div class="links">
-            <a href="https://github.com/yourusername/repo-2" target="_blank">GITHUB REPO ↗</a>
-          </div>
-        </article>
+        <!-- Second Project Slot Intentionally Blank -->
+        <article class="card card--blank" aria-label="Future project slot"></article>
       </div>
     </section>
 
-    <!-- 02. Certifications -->
+    <!-- Certifications -->
     <section id="certifications">
       <div class="section-head">
-        <h2>02. Certifications</h2>
+        <h2>Certifications</h2>
         <span class="mono">VERIFIED // PROOF</span>
       </div>
 
       <div class="cert-list">
         <div class="cert-row">
           <div>
-            <div class="cert-title">Certification Name</div>
-            <div class="mono">ISSUER // DATE</div>
+            <div class="cert-title">Intermediate C++ Programming Techniques</div>
+            <div class="mono">MICROSOFT (COURSERA) // MAR 7, 2026</div>
           </div>
-          <a href="assets/cert-1.pdf" target="_blank">VIEW PROOF (PDF/IMG) ↗</a>
+          <div class="cert-actions">
+            <a href="https://coursera.org/verify/43Y33T49YCNZ" target="_blank" rel="noopener">VERIFY ONLINE ↗</a>
+            <a href="assets/Coursera 43Y33T49YCNZ.pdf" target="_blank">VIEW PDF ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-row">
+          <div>
+            <div class="cert-title">Hacking Exercise For Health: The Surprising New Science of Fitness</div>
+            <div class="mono">MCMASTER UNIVERSITY (COURSERA) // JAN 24, 2026</div>
+          </div>
+          <div class="cert-actions">
+            <a href="https://coursera.org/verify/71H2LM9GMTLJ" target="_blank" rel="noopener">VERIFY ONLINE ↗</a>
+            <a href="assets/Coursera 71H2LM9GMTLJ.pdf" target="_blank">VIEW PDF ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-row">
+          <div>
+            <div class="cert-title">Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)</div>
+            <div class="mono">MICROSOFT / CERTIPORT (ID: CeNp-DkNY) // SEP 23, 2025</div>
+          </div>
+          <div class="cert-actions">
+            <a href="https://verify.certiport.com" target="_blank" rel="noopener">CERTIPORT VERIFY ↗</a>
+            <a href="assets/Cert9337203990.pdf" target="_blank">VIEW PDF ↗</a>
+          </div>
+        </div>
+
+        <div class="cert-row">
+          <div>
+            <div class="cert-title">Introduction to Computers and Office Productivity Software</div>
+            <div class="mono">THE HONG KONG UNIVERSITY OF SCIENCE AND TECHNOLOGY (COURSERA) // SEP 8, 2025</div>
+          </div>
+          <div class="cert-actions">
+            <a href="https://coursera.org/verify/22870VTNASIU" target="_blank" rel="noopener">VERIFY ONLINE ↗</a>
+            <a href="assets/Coursera 22870VTNASIU.pdf" target="_blank">VIEW PDF ↗</a>
+          </div>
         </div>
       </div>
     </section>
 
     <footer>
       <span class="mono">CHARLES TERRENCE R. NIERVA</span>
-      <span class="mono">STATUS: MAIN_BRANCH</span>
+      <span class="mono">DATE | 12-04-2026</span>
     </footer>
 
   </main>
