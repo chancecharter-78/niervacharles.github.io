@@ -36,13 +36,45 @@
     .first-frame {
       border: 1px solid var(--line);
       background: #fff;
-      margin-bottom: 3rem;
+      margin-bottom: 2.25rem;
     }
 
     .first-frame img {
       display: block;
       width: 100%;
       height: auto;
+    }
+
+    /* Bio Section */
+    .bio {
+      border: 1px solid var(--line);
+      background: var(--card-bg);
+      backdrop-filter: blur(2px);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .bio-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .bio-header h1 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .bio-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-style: italic;
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: #242522;
     }
 
     /* Section Headers */
@@ -96,6 +128,7 @@
     .card-top {
       display: flex;
       justify-content: space-between;
+      gap: 0.5rem;
       margin-bottom: 0.75rem;
     }
 
@@ -123,7 +156,7 @@
       color: var(--ink);
       text-decoration: none;
       border-bottom: 1px solid var(--ink);
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 0.8rem;
     }
 
@@ -178,15 +211,25 @@
 <body>
   <main class="sheet">
 
-    <!-- Header Banner -->
     <header class="first-frame">
-      <img src="assets/first.jpeg" alt="Meadow botanical line art banner">
+      <img src="assets/first.png" alt="Meadow botanical line art banner">
     </header>
+
+    <!-- About / Bio -->
+    <section class="bio" aria-label="Introduction">
+      <div class="bio-header">
+        <h1>Charles Terrence R. Nierva</h1>
+        <span class="mono">CS // MAPÚA MCM</span>
+      </div>
+      <p class="bio-text">
+        hi! i’m charles. i’m studying computer science at mapúa malayan colleges mindanao and spending way too much time writing python, breaking my own code, and trying to build cool stuff anyway. i like turning weird ideas into real projects and learning as i go.
+      </p>
+    </section>
 
     <!-- Projects -->
     <section id="projects">
       <div class="section-head">
-        <h2>Projects (Source)</h2>
+        <h2>Projects</h2>
         <span class="mono">DIR // REPOSITORIES</span>
       </div>
 
@@ -202,11 +245,10 @@
           </div>
           <div class="links">
             <a href="https://github.com/chancecharter-78/Private_Draft_OOP_Edu_Minigame" target="_blank" rel="noopener">GITHUB REPO ↗</a>
-            <a href="assets/Private_Draft_OOP_Edu_Minigame-VoidingBoredoma08n.zip" download>SOURCE .ZIP ↓</a>
+            <a href="https://share.streamlit.io/" target="_blank" rel="noopener">PROTOTYPE APP ↗</a>
           </div>
         </article>
 
-        <!-- Second Project Slot Intentionally Blank -->
         <article class="card card--blank" aria-label="Future project slot"></article>
       </div>
     </section>
